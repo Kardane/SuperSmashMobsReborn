@@ -1,0 +1,31 @@
+{
+  "death1": {"sounds": ["supersmashmobs:death1"]},
+  "death2": {"sounds": ["supersmashmobs:death2"]},
+  "finalsmash": {"sounds": ["supersmashmobs:finalsmash"]},
+
+  "bgm.steve1": {"sounds": ["supersmashmobs:bgm/steve1"]},
+  "bgm.steve2": {"sounds": ["supersmashmobs:bgm/steve2"]},
+  "bgm.kingklul1": {"sounds": ["supersmashmobs:bgm/kingklul"]},
+  "bgm.starfox1": {"sounds": ["supersmashmobs:bgm/starfox"]},
+  "bgm.metaknight1": {"sounds": ["supersmashmobs:bgm/metaknight"]},
+  "bgm.falcon1": {"sounds": ["supersmashmobs:bgm/falcon"]},
+  "bgm.zelda1": {"sounds": ["supersmashmobs:bgm/zelda1"]},
+  "bgm.zelda2": {"sounds": ["supersmashmobs:bgm/zelda2"]},
+  "bgm.terry1": {"sounds": ["supersmashmobs:bgm/terry"]},
+  "bgm.steve3": {"sounds": ["supersmashmobs:bgm/steve3"]},
+
+  "game.1": {"sounds": ["supersmashmobs:game/cd1"]},
+  "game.2": {"sounds": ["supersmashmobs:game/cd2"]},
+  "game.3": {"sounds": ["supersmashmobs:game/cd3"]},
+  "game.4": {"sounds": ["supersmashmobs:game/cd4"]},
+  "game.5": {"sounds": ["supersmashmobs:game/cd5"]},
+  "game.gameset": {"sounds": ["supersmashmobs:game/gameset"]},
+  "game.go": {"sounds": ["supersmashmobs:game/go"]},
+  "game.ready": {"sounds": ["supersmashmobs:game/ready"]},
+  "game.prepare": {"sounds": ["supersmashmobs:game/prepare"]},
+  "game.charsel": {
+    "sounds": [
+      "supersmashmobs:game/charsel"
+    ]
+  }
+}

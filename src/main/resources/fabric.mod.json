@@ -4,7 +4,7 @@
   "version": "${version}",
   "name": "SuperSmashMobs",
   "description": "",
-  "authors": [],
+  "authors": ["Karn__"],
   "contact": {
     "repo": "https://github.com/Admin/SuperSmashMobs"
   },
@@ -12,9 +12,6 @@
   "icon": "assets/supersmashmobs/icon.png",
   "environment": "*",
   "entrypoints": {
-    "client": [
-      "org.karn.supersmashmobs.client.SuperSmashMobsClient"
-    ],
     "main": [
       "org.karn.supersmashmobs.SuperSmashMobs"
     ]

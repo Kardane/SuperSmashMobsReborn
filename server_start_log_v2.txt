@@ -1,0 +1,406 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/C:/Users/parkj/.gradle/wrapper/dists/gradle-9.2.0-bin/11i5gvueggl8a5cioxuftxrik/gradle-9.2.0/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.2.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+Fabric Loom: 1.13.6
+
+> Task :compileJava
+Note: C:\Users\parkj\IdeaProjects\SuperSmashMobsReborn\src\main\java\org\karn\supersmashmobs\command\GameCommand.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :processResources UP-TO-DATE
+> Task :classes
+> Task :generateLog4jConfig UP-TO-DATE
+> Task :generateRemapClasspath UP-TO-DATE
+> Task :generateDLIConfig UP-TO-DATE
+> Task :configureLaunch UP-TO-DATE
+
+> Task :runServer
+[34m[22:44:19][m [32m[main/INFO][m [36m(FabricLoader/GameProvider)[m [0mLoading Minecraft 1.21.11 with Fabric Loader 0.18.2
+[m[34m[22:44:19][m [32m[main/INFO][m [36m(FabricLoader)[m [0mLoading 52 mods:
+	- fabric-api 0.141.2+1.21.11
+	- fabric-api-base 1.0.5+4ebb5c0853
+	- fabric-api-lookup-api-v1 1.6.113+1fb1cde953
+	- fabric-biome-api-v1 17.1.1+4fc5413f53
+	- fabric-block-api-v1 1.1.10+4ebb5c0853
+	- fabric-block-view-api-v2 1.0.39+4ebb5c0853
+	- fabric-command-api-v2 2.4.7+6b42a6003e
+	- fabric-content-registries-v0 10.2.14+4fc5413f53
+	- fabric-convention-tags-v1 2.1.55+7f945d5b53
+	- fabric-convention-tags-v2 2.17.3+8ef948ba53
+	- fabric-crash-report-info-v1 0.3.23+4ebb5c0853
+	- fabric-data-attachment-api-v1 1.8.47+eed0806f3e
+	- fabric-data-generation-api-v1 23.4.0+69974c4e3e
+	- fabric-dimensions-v1 4.0.28+4fc5413f53
+	- fabric-entity-events-v1 3.1.1+1d0ab4303e
+	- fabric-events-interaction-v0 4.1.0+3b89ecf63e
+	- fabric-game-rule-api-v1 2.0.3+4fc5413f53
+	- fabric-gametest-api-v1 3.1.27+4fc5413f53
+	- fabric-item-api-v1 11.5.20+d0c46b9e3e
+	- fabric-item-group-api-v1 4.2.36+4fc5413f53
+	- fabric-lifecycle-events-v1 2.6.15+4ebb5c0853
+	- fabric-loot-api-v2 3.0.73+3f89f5a553
+	- fabric-loot-api-v3 2.0.20+78c8b46653
+	- fabric-message-api-v1 6.1.12+4ebb5c0853
+	- fabric-networking-api-v1 5.1.5+ae1e07683e
+	- fabric-object-builder-api-v1 21.1.39+4fc5413f3e
+	- fabric-particles-v1 4.2.11+4fc5413f3e
+	- fabric-permissions-api-v0 0.6.1
+	- fabric-recipe-api-v1 8.2.3+4ebb5c083e
+	- fabric-registry-sync-v0 6.2.5+1718722b3e
+	- fabric-rendering-fluids-v1 3.1.43+4ebb5c0853
+	- fabric-resource-conditions-api-v1 5.0.35+4fc5413f53
+	- fabric-resource-loader-v0 3.3.4+4fc5413f53
+	- fabric-resource-loader-v1 1.0.10+78c8b46653
+	- fabric-screen-handler-api-v1 1.3.161+4fc5413f3e
+	- fabric-serialization-api-v1 1.0.5+4ebb5c0853
+	- fabric-tag-api-v1 1.2.20+4fc5413f53
+	- fabric-transfer-api-v1 6.0.24+4fc5413f53
+	- fabric-transitive-access-wideners-v1 7.1.0+014c8cec3e
+	- fabricloader 0.18.2
+	- java 21
+	- minecraft 1.21.11
+	- mixinextras 0.5.0
+	- packet_tweaker 0.6.0+1.21.10
+	- placeholder-api 2.8.1+1.21.10
+	- player-data-api 0.9.1+1.21.11
+	- polymer-common 0.15.1+1.21.11
+	- polymer-core 0.15.1+1.21.11
+	- polymer-networking 0.15.1+1.21.11
+	- polymer-registry-sync-manipulator 0.15.1+1.21.11
+	- polymer-resource-pack 0.15.1+1.21.11
+	- supersmashmobs 1.1
+[m[34m[22:44:20][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mSpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/C:/Users/parkj/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/80fc3a9f592673cea87f4cd702f87991c6c9fe4d/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[m[34m[22:44:20][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mLoaded Fabric development mappings for mixin remapper!
+[m[34m[22:44:20][m [32m[main/INFO][m [36m(FabricLoader/Mixin)[m [0mCompatibility level set to JAVA_21
+[m[34m[22:44:23][m [32m[main/INFO][m [36m(FabricLoader/MixinExtras|Service)[m [0mInitializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[m[34m[22:44:45][m [32m[main/INFO][m [36m(supersmashmobs)[m [0mSuperSmashMobs Online!
+[m[34m[22:44:46][m [32m[main/INFO][m [36m(Minecraft)[m [0mEnvironment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[m[34m[22:44:48][m [33m[main/WARN][m [36m(Minecraft)[m [0mMissing data pack fabric
+[m[34m[22:44:48][m [33m[main/WARN][m [36m(Minecraft)[m [0mMissing data pack infinities
+[m[34m[22:44:48][m [33m[main/WARN][m [36m(Minecraft)[m [0mMissing data pack styledchat
+[m[34m[22:44:52][m [32m[main/INFO][m [36m(Minecraft)[m [0mLoaded 1470 recipes
+[m[34m[22:44:52][m [31m[main/ERROR][m [36m(Minecraft)[m [31mFailed to load function ssm:kit/skeleton
+[m
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 2:  at position 0: <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1770)
+	at knot//net.minecraft.resource.SimpleResourceReload.method_67576(SimpleResourceReload.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1423)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 2:  at position 0: <--[HERE]
+	at knot//net.minecraft.server.function.CommandFunction.create(CommandFunction.java:80)
+	at knot//net.minecraft.server.function.FunctionLoader.method_29451(FunctionLoader.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+	... 7 more
+[34m[22:44:52][m [31m[main/ERROR][m [36m(Minecraft)[m [31mFailed to load function ssm:kit/enderman
+[m
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 2: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1770)
+	at knot//net.minecraft.resource.SimpleResourceReload.method_67576(SimpleResourceReload.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1423)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 2: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+	at knot//net.minecraft.server.function.CommandFunction.create(CommandFunction.java:80)
+	at knot//net.minecraft.server.function.FunctionLoader.method_29451(FunctionLoader.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+	... 7 more
+[34m[22:44:52][m [31m[main/ERROR][m [36m(Minecraft)[m [31mFailed to load function ssm:kit/zombie
+[m
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 2:  at position 0: <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1770)
+	at knot//net.minecraft.resource.SimpleResourceReload.method_67576(SimpleResourceReload.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1423)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 2:  at position 0: <--[HERE]
+	at knot//net.minecraft.server.function.CommandFunction.create(CommandFunction.java:80)
+	at knot//net.minecraft.server.function.FunctionLoader.method_29451(FunctionLoader.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+	... 7 more
+[34m[22:44:52][m [31m[main/ERROR][m [36m(Minecraft)[m [31mFailed to load function ssm:kit/creeper
+[m
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 2:  at position 0: <--[HERE]
+	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315)
+	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1770)
+	at knot//net.minecraft.resource.SimpleResourceReload.method_67576(SimpleResourceReload.java:51)
+	at java.base/java.util.concurrent.ForkJoinTask$RunnableExecuteAction.exec(ForkJoinTask.java:1423)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1312)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1843)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1808)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188)
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 2:  at position 0: <--[HERE]
+	at knot//net.minecraft.server.function.CommandFunction.create(CommandFunction.java:80)
+	at knot//net.minecraft.server.function.FunctionLoader.method_29451(FunctionLoader.java:85)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
+	... 7 more
+[34m[22:44:52][m [32m[main/INFO][m [36m(Minecraft)[m [0mLoaded 1584 advancements
+[m[34m[22:44:53][m [32m[main/INFO][m [36m(BiomeModificationImpl)[m [0mApplied 0 biome modifications to 0 of 65 new biomes in 3.361 ms
+[m[34m[22:44:53][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mStarting minecraft server version 1.21.11
+[m[34m[22:44:53][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mLoading properties
+[m[34m[22:44:53][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mDefault game type: ADVENTURE
+[m[34m[22:44:53][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mGenerating keypair
+[m[34m[22:44:53][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mStarting Minecraft server on *:25565
+[m[34m[22:44:54][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mPreparing level "world"
+[m[34m[22:44:55][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mLoading 0 persistent chunks...
+[m[34m[22:44:55][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mPreparing spawn area: 100%
+[m[34m[22:44:55][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mTime elapsed: 13 ms
+[m[34m[22:44:55][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mDone (1.135s)! For help, type "help"
+[m[34m[22:45:55][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mServer empty for 60 seconds, pausing
+[m[34m[22:48:16][m [32m[User Authenticator #1/INFO][m [36m(Minecraft)[m [0mUUID of player Karned is b053b02f-33ef-487e-a7e0-88bda770e30d
+[m[34m[22:48:25][m [33m[Server thread/WARN][m [36m(Minecraft)[m [0mIgnored advancement 'minecraft:recipes/decorations/chain' in progress file .\world\advancements\b053b02f-33ef-487e-a7e0-88bda770e30d.json - it doesn't exist anymore?
+[m[34m[22:48:25][m [31m[Server thread/ERROR][m [36m(Minecraft)[m [31mTried to load unrecognized recipe: ResourceKey[minecraft:recipe / minecraft:chain] removed now.
+[m[34m[22:48:25][m [31m[Server thread/ERROR][m [36m(Minecraft)[m [31mTried to load unrecognized recipe: ResourceKey[minecraft:recipe / minecraft:chain] removed now.
+[m[34m[22:48:26][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mKarned[/127.0.0.1:54557] logged in with entity id 1 at (-5.623438804131546, 53.0, 1.0513324391324568)
+[m[34m[22:48:26][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:26][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: An entity is required to run this command here
+[m[34m[22:48:27][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0mKarned (formerly known as Karn__) joined the game
+[m[34m[22:48:28][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:28][m [33m[Server thread/WARN][m [36m(Minecraft)[m [0mCan't keep up! Is the server overloaded? Running 3354ms or 67 ticks behind
+[m[34m[22:48:29][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:32][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:32][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:33][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:33][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:34][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:35][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:36][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:37][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:38][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:39][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:41][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:41][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:42][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:43][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:44][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:45][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:46][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:47][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:48][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:49][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:50][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:51][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:52][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:53][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:54][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:55][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:56][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:57][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:58][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:48:59][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:00][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:01][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:02][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:03][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:04][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:05][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:06][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:07][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:08][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:09][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:10][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:11][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:12][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:13][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:14][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:15][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:16][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:17][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:18][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:19][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:20][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:21][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:22][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:23][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:24][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:25][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:26][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:27][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:28][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:29][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:30][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:31][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:32][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:33][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:34][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:35][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:36][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:37][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:38][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:39][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:40][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:41][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:42][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:43][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:44][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:45][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:46][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:47][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:48][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:48][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDOUT]: Kit set to kit.supersmashmobs.creeper
+[m[34m[22:49:48][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:49][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:50][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:51][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:51][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:52][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:52][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:53][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:54][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:54][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:55][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:56][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:57][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:58][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:49:59][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:00][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:01][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:02][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:03][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:04][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:05][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:06][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:06][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:07][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:08][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:08][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:08][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:09][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:10][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:11][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:12][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:13][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:13][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:13][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDOUT]: Kit set to kit.supersmashmobs.enderman
+[m[34m[22:50:14][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:15][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:15][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:16][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:16][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:17][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:18][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:19][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:20][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:21][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:22][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:23][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:24][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:25][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:26][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:27][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:27][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:27][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDOUT]: Kit set to kit.supersmashmobs.zombie
+[m[34m[22:50:28][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:29][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:30][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:31][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:32][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:33][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:34][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:35][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:36][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:37][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:38][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:39][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:39][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:39][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDOUT]: Kit set to kit.supersmashmobs.skeleton
+[m[34m[22:50:40][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:41][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:42][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:43][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:44][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:45][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:46][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:47][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:48][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:49][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:50][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:51][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:52][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:53][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:54][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:55][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:56][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:57][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:58][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:50:59][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:00][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:01][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:02][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:03][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:04][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:05][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:06][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:07][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:08][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:09][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:10][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:11][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:12][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:13][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:14][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:15][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:16][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:17][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:18][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:19][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:20][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:21][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:22][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:23][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:24][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:25][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:26][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:27][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:28][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:29][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:30][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:31][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:32][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:33][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:34][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:35][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:36][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:37][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:38][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:39][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:40][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:41][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:42][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:43][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:44][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:45][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:46][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:47][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:48][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:49][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:50][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:51][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:52][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:53][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:54][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m[34m[22:51:55][m [32m[Server thread/INFO][m [36m(Minecraft)[m [0m[STDERR]: com.mojang.brigadier.exceptions.CommandSyntaxException: Unknown or incomplete command. See below for error at position 0: <--[HERE]
+[m^CÀÏ°ý ÀÛ¾÷À» ³¡³»½Ã°Ú½À´Ï±î (Y/N)? ^C

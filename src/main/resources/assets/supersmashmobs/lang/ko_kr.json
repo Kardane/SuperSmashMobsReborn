@@ -1,4 +1,5 @@
 {
-  "job.supersmashmobs.none": "무능력",
-  "kit.minecraft.none": "무능력"
+  "kit.supersmashmobs.none": "무능력",
+  "kit.supersmashmobs.skeleton": "스켈레톤",
+  "kit.supersmashmobs.zombie": "좀비"
 }

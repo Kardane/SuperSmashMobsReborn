@@ -1,4 +1,4 @@
-package org.karn.supersmashmobs.mixin;
+package org.karn.supersmashmobs;
 
 import net.minecraft.util.math.Vec3d;
 

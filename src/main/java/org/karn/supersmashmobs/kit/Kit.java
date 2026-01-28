@@ -1,55 +1,129 @@
 package org.karn.supersmashmobs.kit;
 
 import net.minecraft.entity.EntityType;
-import net.minecraft.item.ItemStack;
-import net.minecraft.registry.entry.RegistryEntry;
+import net.minecraft.entity.LivingEntity;
+import net.minecraft.server.world.ServerWorld;
+import net.minecraft.sound.SoundEvent;
+import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.Util;
-import org.gjdd.batoru.job.Job;
 import org.jetbrains.annotations.Nullable;
 import org.karn.supersmashmobs.registry.SSMRegistries;
+import org.karn.supersmashmobs.util.SSMUtil;
 
-public abstract class AbstractKit {
-    public EntityType disguiseType;
-    public String jobID;
-    public String skill1ID;
-    public String skill2ID;
-    public String skill3ID;
-    public String skill4ID;
-    public ItemStack mainhandItem;
+public abstract class Kit {
+	public EntityType disguiseType;
+	public String jobID;
+	public String displayName;
 
-    public Integer Health;
-    public Integer HealthRegen;
-    public Integer KnockbackMultiplier;
-    public Float AttackSpeed;
-    public Float AttackDamage;
-    public Float Speed;
-    public int SmashGauge = 100;
+	public int Health;
+	public int HealthRegen;
+	public int KnockbackMultiplier;
+	public int AttackSpeed;
+	public Float AttackDamage;
+	public Float Speed;
+	public Float Scale;
 
-    private @Nullable String translationKey;
+	public Skill skillA;
+	public Skill skillB;
+	public Skill skillC;
+	public Skill skillD;
 
-    public AbstractKit(EntityType disguiseType, String jobID,
-                       String skill1ID, String skill2ID, String skill3ID, String skill4ID,
-                       ItemStack mainhandItem,
-                       Integer health, Integer healthRegen, Integer knockbackMultiplier,
-                       Float attackSpeed, Float attackDamage, Float speed) {
-        this.disguiseType = disguiseType;
-        this.jobID = jobID;
-        this.skill1ID = skill1ID;
-        this.skill2ID = skill2ID;
-        this.skill3ID = skill3ID;
-        this.skill4ID = skill4ID;
-        this.mainhandItem = mainhandItem;
-        this.Health = health;
-        this.HealthRegen = healthRegen;
-        this.KnockbackMultiplier = knockbackMultiplier;
-        this.AttackSpeed = attackSpeed;
-        this.AttackDamage = attackDamage;
-        this.Speed = speed;
-    }
+	public @Nullable Skill basicRangedAttack;
+	public @Nullable Skill basicHoldAttack;
 
-    public String getTranslationKey() {
-        if (translationKey == null)
-            translationKey = Util.createTranslationKey("kit", SSMRegistries.KIT.getId(this));
-        return translationKey;
-    }
+	public int SmashGauge = 100;
+
+	private @Nullable String translationKey;
+
+	public Kit(EntityType disguiseType, String jobID,
+			int health, int healthRegen, int knockbackMultiplier,
+			int attackSpeed, Float attackDamage, Float speed,
+			Skill skillA, Skill skillB, Skill skillC, Skill skillD, int SmashGauge) {
+		this.disguiseType = disguiseType;
+		this.jobID = jobID;
+		this.Health = health;
+		this.HealthRegen = healthRegen;
+		this.KnockbackMultiplier = knockbackMultiplier;
+		this.AttackSpeed = attackSpeed;
+		this.AttackDamage = attackDamage;
+		this.Speed = speed;
+		this.skillA = skillA;
+		this.skillB = skillB;
+		this.skillC = skillC;
+		this.skillD = skillD;
+		this.Scale = 1f;
+		this.SmashGauge = SmashGauge;
+	}
+
+	public Kit(EntityType disguiseType, String jobID,
+			int health, int healthRegen, int knockbackMultiplier,
+			int attackSpeed, Float attackDamage, Float Scale, Float speed,
+			Skill skillA, Skill skillB, Skill skillC, Skill skillD, int SmashGauge) {
+		this.disguiseType = disguiseType;
+		this.jobID = jobID;
+		this.Health = health;
+		this.HealthRegen = healthRegen;
+		this.KnockbackMultiplier = knockbackMultiplier;
+		this.AttackSpeed = attackSpeed;
+		this.AttackDamage = attackDamage;
+		this.Speed = speed;
+		this.skillA = skillA;
+		this.skillB = skillB;
+		this.skillC = skillC;
+		this.skillD = skillD;
+		this.Scale = Scale;
+		this.SmashGauge = SmashGauge;
+	}
+
+	public Kit(EntityType disguiseType, String jobID,
+			int health, int healthRegen, int knockbackMultiplier,
+			int attackSpeed, Float attackDamage, Float speed,
+			Skill skillA, Skill skillB, Skill skillC, Skill skillD, @Nullable Skill basicRangedAttack) {
+		this.disguiseType = disguiseType;
+		this.jobID = jobID;
+		this.Health = health;
+		this.HealthRegen = healthRegen;
+		this.KnockbackMultiplier = knockbackMultiplier;
+		this.AttackSpeed = attackSpeed;
+		this.AttackDamage = attackDamage;
+		this.Speed = speed;
+		this.skillA = skillA;
+		this.skillB = skillB;
+		this.skillC = skillC;
+		this.skillD = skillD;
+		this.basicRangedAttack = basicRangedAttack;
+	}
+
+	public String getTranslationKey() {
+		if (translationKey == null)
+			translationKey = Util.createTranslationKey("kit", SSMRegistries.KIT.getId(this));
+		return translationKey;
+	}
+
+	public boolean isRanged() {
+		return false;
+	}
+
+	public boolean hasHoldingAttack() {
+		return false;
+	}
+
+	public int getMaxSmashGauge() {
+		return SmashGauge;
+	}
+
+	public String getDisguiseId() {
+		return disguiseType.getTranslationKey().substring(17);
+	}
+
+	public void playHurtSound(LivingEntity entity) {
+		var server = entity.getEntityWorld().getServer();
+		SSMUtil.executeCommand(server,
+				"execute as @s at @s run playsound entity." + getDisguiseId() + ".hurt master @a ~ ~ ~ 1 1",
+				server.getCommandSource().withSilent().withEntity(entity));
+	}
+
+	public String getDisplayName() {
+		return displayName;
+	}
 }

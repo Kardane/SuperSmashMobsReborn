@@ -5,11 +5,11 @@ import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
 import net.minecraft.registry.Registry;
 import org.gjdd.batoru.skill.Skill;
-import org.gjdd.batoru.skill.SkillAction;
+import org.gjdd.batoru.skill.SkillResult;
 import org.karn.supersmashmobs.registry.SSMJobRegistryUtil;
 import org.karn.supersmashmobs.registry.SSMRegistries;
 
-public class NoneKit extends AbstractKit {
+public class NoneKit extends Kit {
     public static final EntityType disguiseType = EntityType.DROWNED;
     public static final String JOBID = "none";
     public static final String SKILL1_ID = "none_a";
@@ -24,16 +24,17 @@ public class NoneKit extends AbstractKit {
     public static final Float ATTACKSPEED = 20F;
     public static final Float ATTACKDAMAGE = 1f;
     public static final Float SPEED = 0.1f;
+    public static final int SMASHGAUGE = 100;
 
     private static final Skill NONESKILL1 = Skill.builder()
-            .action(
-                    SkillAction.builder()
-                            .useWithSuccess(context -> {
-                                context.source().velocityModified = true;
-                                context.source().setVelocity(context.source().getRotationVector());
-                                context.source().setSkillCooldown(context.skill(), 10);
-                            }).build()
-            ).build();
+            .setCondition(context -> SkillResult.success())
+            .setAction(context -> {
+                context.source().velocityModified = true;
+                context.source().setVelocity(context.source().getRotationVector());
+                context.source().setSkillCooldown(context.skill(), 50);
+                return SkillResult.success();
+            })
+            .build();
 
     public NoneKit() {
         super(disguiseType, JOBID,

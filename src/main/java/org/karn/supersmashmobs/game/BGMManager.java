@@ -1,0 +1,2 @@
+package org.karn.supersmashmobs.game;public class BGMManager {
+}

@@ -23,6 +23,7 @@ public abstract class AbstractKit {
     public Float AttackSpeed;
     public Float AttackDamage;
     public Float Speed;
+    public int SmashGauge = 100;
 
     private @Nullable String translationKey;
 
